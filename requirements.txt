@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+duckdb
+matplotlib
+networkx
+pulp
+scipy
+jupyter
+streamlit
